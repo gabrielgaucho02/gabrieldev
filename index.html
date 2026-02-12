@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gabriel Dev - Developer & Pentester</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body data-theme="dark">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">GABRIEL DEV</div>
+      <div class="header-controls">
+        <a id="githubLink" href="https://github.com/gabrielgaucho02" target="_blank" rel="noopener" class="icon-link">GitHub</a>
+        <a id="instaLink" href="https://www.instagram.com/gabrielgauchooo/" target="_blank" rel="noopener" class="icon-link">Insta</a>
+        <button id="langToggle" class="lang-btn" aria-label="Alternar idioma">PT</button>
+        <button id="themeToggle" class="theme-btn" aria-label="Alternar tema">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <div class="hero-photo" id="heroPhoto">
+            <img id="profileImg" src="assets/images/profile.jpg" alt="Gabriel">
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <h1 id="heroName" class="hero-title">Gabriel Dev</h1>
+          <div class="hero-subtitle" id="heroTitle">Dev • Cibersecurity • Programador</div>
+          <div class="hero-location" id="heroLocation">22 anos • Estação, RS</div>
+
+          <p class="hero-desc" id="heroDesc">
+            <!-- Texto profissional será injetado pelo JS -->
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Ver Projetos</a>
+            <a href="#contact" class="btn btn-secondary">Contato Profissional</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">Sobre</h2>
+        <div class="about-content" id="aboutText"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projetos</h2>
+        <div class="projects-grid" id="projectsGrid">
+          <!-- cards geradas por JS -->
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="section-title">Experiência</h2>
+        <div class="experience-grid">
+          <div class="experience-card"><h3>Red Team & Recon</h3><p>Reconhecimento ofensivo, análise de superfície de ataque e identificação de vetores.</p></div>
+          <div class="experience-card"><h3>Desenvolvimento de Ferramentas</h3><p>PortScan, ICMP, Web Crawler, BruteForce e ferramentas internas.</p></div>
+          <div class="experience-card"><h3>Automação e Python</h3><p>Soluções em Python para automação, extração e GUIs com foco em performance.</p></div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contact" class="section">
+      <div class="container contact-container">
+        <h2 class="section-title">Contato</h2>
+        <div class="contact-content">
+          <div class="contact-item"><strong>E-mail:</strong> <a href="mailto:pentest.gabriel@outlook.com">pentest.gabriel@outlook.com</a></div>
+          <div class="contact-item"><strong>Localização:</strong> Estação, RS</div>
+          <div class="contact-item social-row">
+            <a href="https://github.com/gabrielgaucho02" target="_blank" class="btn btn-secondary small">GitHub</a>
+            <a href="https://www.instagram.com/gabrielgauchooo/" target="_blank" class="btn btn-secondary small">Instagram</a>
+            <a href="https://www.linkedin.com/in/victor-gabriel-90128327a/?trk=public_profile-settings_edit-profile-content" target="_blank" class="btn btn-secondary small">Linkedin</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="footerYear">2024</span> Gabriel Dev — Developer & Pentester</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
